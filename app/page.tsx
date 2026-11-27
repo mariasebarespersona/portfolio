@@ -95,14 +95,13 @@ export default function Hola() {
           screen reader with four button labels and a search engine with a
           title. This is the page described once, in plain words, for both. */}
       <p className="sr-only">
-        María Sebares is an AI Engineer and founder based between San Francisco
-        and Madrid. She runs Tumai, a B2B startup whose software a modular home
-        dealer in Texas runs their business on, with paying customers in
-        production, and she is raising an angel round. She also builds NeuroPop,
-        three tools that turn brain research into something a person can use,
-        and is open to collaborations on it. Previously an AI Engineer at IBM for
-        three years, building agentic systems for a bank. MSci Neuroscience,
-        University College London.
+        María Sebares is a neuroscientist and AI engineer based in Madrid. She
+        builds NeuroPop, tools that turn brain research into something a person
+        can use, starting with a home-practice app for people after a stroke,
+        and is open to collaborations on it. Before that she built Neuro Ad
+        Analyzer, which scores ads for attention and emotional response.
+        Previously an AI Engineer at IBM for three years, building agentic
+        systems for a bank. MSci Neuroscience, University College London.
       </p>
 
       {/* the greeting */}

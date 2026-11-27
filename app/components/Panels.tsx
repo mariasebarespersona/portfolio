@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
-import { major, minor, evidence, outcome, pending, domain, facts, tracks, path, EMAIL } from "../data/content";
+import { major, minor, evidence, outcome, domain, facts, tracks, path, EMAIL } from "../data/content";
 
 const Section = ({ title, children }: { title: string; children: React.ReactNode }) => (
   <section className="mt-10 first:mt-0">
@@ -17,13 +17,13 @@ export function WorkPanel() {
         What I am building
       </h2>
       <p className="mt-3 max-w-[58ch] text-[16px] leading-relaxed text-[color:var(--on-void-2)]">
-        Two products with customers paying for them, and one experiment I keep
-        coming back to.
+        Neuroscience I can put in someone&apos;s hands. NeuroPop is the main
+        thing; Neuro Ad Analyzer came before it.
       </p>
 
-      <Section title="The main three">
+      <Section title="Now">
         <ul className="grid gap-5 sm:grid-cols-2">
-          {/* Tumai */}
+          {/* NeuroPop */}
           <li className="card-surface overflow-hidden rounded-xl border border-[color:var(--screen-line)] sm:col-span-2">
             <div className="grid sm:grid-cols-2">
               <Image
@@ -62,54 +62,6 @@ export function WorkPanel() {
             </div>
           </li>
 
-          {/* The Madrid one. No screenshot on purpose: it has no public face
-              yet, and a stock image would be a lie about how finished it is. */}
-          <li className="card-surface flex flex-col rounded-xl border border-dashed border-[color:var(--screen-line)] p-5">
-            <div className="mono flex flex-wrap items-center gap-x-3 gap-y-1 text-[10px] text-[color:var(--on-void-2)]">
-              <span className="strong">In production</span>
-              <span>{pending.year}</span>
-              <span>{pending.note}</span>
-            </div>
-            <h4 className="mt-1.5 text-lg font-semibold tracking-[-0.02em]">{pending.name}</h4>
-            <p className="mt-1.5 text-[14px] leading-relaxed">{pending.outcome}</p>
-          </li>
-
-          {/* NeuroPop */}
-          <li className="card-surface overflow-hidden rounded-xl border border-[color:var(--screen-line)]">
-            <Image
-              src={major[1].cover}
-              alt={`${major[1].name} interface`}
-              width={1280}
-              height={800}
-              className="h-auto w-full"
-            />
-            <div className="p-4">
-              <div className="mono flex flex-wrap items-center gap-x-3 gap-y-1 text-[10px] text-[color:var(--on-void-2)]">
-                <span className="strong">{evidence[major[1].slug]}</span>
-                <span>{major[1].year}</span>
-              </div>
-              <h4 className="mt-1.5 text-lg font-semibold tracking-[-0.02em]">
-                {major[1].name}
-              </h4>
-              <p className="mt-1.5 text-[14px] leading-relaxed">{outcome[major[1].slug]}</p>
-              <div className="-mx-2 mt-2 flex flex-wrap items-center gap-1 text-[12px]">
-                <a
-                  href={`/work/${major[1].slug}`}
-                  className="wash rounded-md px-2 py-2 underline decoration-[color:var(--on-void-2)] underline-offset-4 transition-colors hover:decoration-[color:var(--on-void)]"
-                >
-                  Read the case
-                </a>
-                <a
-                  href={major[1].externalLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="wash inline-flex items-center gap-1 rounded-md px-2 py-2 text-[color:var(--on-void-2)] transition-colors hover:text-[color:var(--on-void)]"
-                >
-                  {domain(major[1])} <ArrowUpRight size={12} strokeWidth={1.5} />
-                </a>
-              </div>
-            </div>
-          </li>
         </ul>
       </Section>
 
@@ -164,8 +116,8 @@ export function AboutPanel() {
         Neuroscience, then AI
       </h2>
       <p className="mt-3 max-w-[56ch] text-[16px] leading-relaxed text-[color:var(--on-void-2)]">
-        Founder of a B2B startup with paying customers, raising an angel round. And a
-        second thing I keep building on the side.
+        I studied neuroscience at UCL, spent three years building AI at IBM, and
+        now I build neurotech.
       </p>
 
       <ol className="relative mt-8 border-l border-[color:var(--screen-line)] pl-6">
@@ -183,29 +135,7 @@ export function AboutPanel() {
         ))}
       </ol>
 
-      {/* The line splits rather than the text explaining that it does. Two
-          things at once is the one thing this section kept failing to say. */}
-      <div className="pl-6">
-        <svg
-          viewBox="0 0 320 54"
-          className="h-[54px] w-full"
-          aria-hidden
-          preserveAspectRatio="none"
-        >
-          <path
-            d="M2 0 V22 Q2 34 20 34 H300 Q318 34 318 46 V54"
-            fill="none"
-            stroke="var(--screen-line)"
-            strokeWidth="1.5"
-          />
-          <path d="M2 34 V54" fill="none" stroke="var(--accent)" strokeWidth="1.5" />
-          <path d="M318 46 V54" fill="none" stroke="var(--accent)" strokeWidth="1.5" />
-        </svg>
-      </div>
-      <p className="mono mb-5 mt-1 text-[11px] uppercase tracking-[0.2em] text-[color:var(--accent-ink)]">
-        Since 2025, both at once
-      </p>
-      <div className="grid gap-8 border-t border-[color:var(--accent)]/25 pt-7 sm:grid-cols-2 sm:gap-10">
+      <div className="grid gap-8 border-t border-[color:var(--accent)]/25 pt-7">
         {tracks.map((t) => (
           <Track key={t.title} t={t} />
         ))}

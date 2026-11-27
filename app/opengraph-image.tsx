@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "María Sebares, AI Engineer";
+export const alt = "María Sebares, Neuroscientist and AI Engineer";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -29,7 +29,7 @@ export default function OpengraphImage() {
             color: "#5e605b",
           }}
         >
-          AI Engineer and Founder
+          Neuroscientist and AI Engineer
         </div>
         <div
           style={{

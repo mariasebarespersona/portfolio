@@ -33,21 +33,21 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
-  title: "María Sebares - AI Engineer and Founder",
+  title: "María Sebares - Neuroscientist and AI Engineer",
   description:
-    "Portfolio of María Sebares. AI Engineer, founder of Tumai, ex-IBM, with a neuroscience background.",
+    "Portfolio of María Sebares. Neuroscientist (UCL) and AI engineer, ex-IBM, building NeuroPop.",
   openGraph: {
-    title: "María Sebares - AI Engineer and Founder",
+    title: "María Sebares - Neuroscientist and AI Engineer",
     description:
-      "AI Engineer, founder of Tumai, ex-IBM, with a neuroscience background.",
+      "Neuroscientist (UCL) and AI engineer, ex-IBM, building NeuroPop.",
     url: SITE,
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "María Sebares - AI Engineer and Founder",
+    title: "María Sebares - Neuroscientist and AI Engineer",
     description:
-      "AI Engineer, founder of Tumai, ex-IBM, with a neuroscience background.",
+      "Neuroscientist (UCL) and AI engineer, ex-IBM, building NeuroPop.",
   },
   alternates: {
     canonical: SITE,
@@ -72,20 +72,19 @@ export default function RootLayout({
               name: "María Sebares",
               alternateName: "Maria Sebares",
               url: SITE,
-              jobTitle: "AI Engineer and Founder",
+              jobTitle: "Neuroscientist and AI Engineer",
               description:
-                "AI Engineer and founder of Tumai, a B2B startup with paying customers in the US and Spain. Previously AI Engineer at IBM. MSci Neuroscience, UCL.",
+                "Neuroscientist and AI engineer. Founder of NeuroPop, tools that turn brain research into something a person can use. Previously AI Engineer at IBM. MSci Neuroscience, UCL.",
               nationality: ["Spanish", "British"],
               knowsLanguage: ["en", "es", "fr"],
               alumniOf: {
                 "@type": "CollegeOrUniversity",
                 name: "University College London",
               },
-              worksFor: { "@type": "Organization", name: "Tumai", url: "https://tumai.tech" },
+              worksFor: { "@type": "Organization", name: "NeuroPop", url: "https://neurpop.space" },
               sameAs: [
                 "https://www.linkedin.com/in/maria-sebares9",
                 "https://github.com/mariasebarespersona",
-                "https://tumai.tech",
                 "https://neurpop.space",
               ],
             }),
