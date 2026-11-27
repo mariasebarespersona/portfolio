@@ -1,58 +1,48 @@
 MARÍA SEBARES
-Data Scientist/ AI Engineer
-Spanish and British • San Francisco / Madrid
-mariasebares9@gmail.com • 07561076885
+Founder · Neuroscientist and AI Engineer
+Madrid, Spain · mariasebares9@gmail.com · linkedin.com/in/maria-sebares9 · mariasebares.com
+Spanish and British citizen: EU and UK work rights.
+Full CV: https://www.mariasebares.com/resume
 
-PROFESSIONAL SUMMARY
-AI Engineer and Data Scientist with over 3 years of experience specialising in cutting-edge Agentic AI systems and 'full-stack' AI/ML system workflows, with end-to-end expertise in building, deploying, and scaling intelligent Agentic AI. Adept at utilising cutting-edge frameworks and cloud platforms like GCP and AWS, demonstrating expertise in developing scalable APIs and integrating advanced conversational AI features. Proven experience in engaging with clients to understand their unique business needs, and in-turn providing appropriate AI-enabled solutions. Committed to advancing the field of AI with a strong foundation in neuroscience and a focus on continuous professional growth.
+SUMMARY
+Founder and AI engineer with a neuroscience degree from UCL. I founded NeuroPop, a health-tech startup whose app for people after a stroke is already used at home by its first patients. I took it from idea to product on my own, set the business model (centres pay per patient after a trial period) and now work with hospitals and rehabilitation centres to bring it to their patients. Before that I spent three years at IBM shipping agentic LLM systems to production for a bank, on an account worth £5M+. I want to bring brain science, AI and the experience of building a company to a neurotech team.
 
-EMPLOYMENT HISTORY
+EXPERIENCE
+Founder, NeuroPop (health-tech startup) · 2025 to now · Madrid · neurpop.space
+- Founded a health-tech startup that builds a home-practice app for people after a stroke, already used at home by its first patients.
+- Working with Spanish hospitals and neuro-rehabilitation centres in Madrid to bring the app to their patients, on a model where centres pay per patient after a trial period.
+- Designed and shipped the app in Spanish and English: 13 games for visual neglect, emotion in the voice and everyday planning, several of them in 3D, built for users aged 55 to 80.
+- Built the portal where therapists enrol a patient with a QR code, choose their games and follow their activity.
+- Wrote in-browser voice analysis (pitch, loudness, rate) that compares a sentence with the person's own neutral voice. The audio never leaves the phone.
+- Prepared the EU medical device (MDR) qualification and classification consultation with the Spanish medicines agency (AEMPS), with a scientific summary of 25 referenced papers.
 
-Consultant Data Scientist/ AI Engineer | IBM
-London | Nov 2022 to Nov 2025
-• Developed an Agentic Gen-AI Virtual Assistant, significantly improving customer spending insights and driving substantial revenue growth for the company.
-• Led the development of key features related to conversational logic including: Multi-turn, context-aware, input & output guardrails, tools (information extraction, authentication, etc) - utilising cutting-edge frameworks such as AI frameworks DSPy, LangGraph and OpenAI Agents SDK for agentic-LLM work, a mix of fine-tuned small-models/classifiers, and embeddings models.
-• Developed and deployed scalable, production-ready APIs to facilitate real time interaction with systems, ensuring smooth integration, using technologies such as FastAPI and Postman.
-• Have taken an active role with client communication, having been on this project since early POC stages, consistently driving discussions with both technical and non-technical stakeholders during regular meetings and fortnightly playbacks, securing total contract value of £5M+ over 5 quarters.
-• Analysed transaction datasets to develop predictive models with XGBoost, SVM, and random forests, improving financial forecasting accuracy.
-• Managed version control via GitHub, actively reviewing and ensuring team-wide adherence to best practices.
+AI Engineer (Consultant Data Scientist), IBM · Nov 2022 to Nov 2025 · London, UK
+- Built an agentic Gen-AI virtual assistant for a bank's customers, giving them insight into their spending.
+- Led the conversational logic (multi-turn context, guardrails, tool use) on DSPy, LangGraph and the OpenAI Agents SDK, with production APIs in FastAPI.
+- Worked with the client from proof of concept to deployment, on an account worth £5M+ over 5 quarters.
+- Built predictive financial models with XGBoost, SVM and random forests.
 
-Intern | Centre for Finance, Technology and Entrepreneurship (CFTE)
-London | Aug 2021
-• Conducted research on emerging FinTech trends, particularly blockchain and AI in finance.
-• Assisted in preparing reports and presentations analyzing their impact on traditional finance.
-• Supported the development of educational content, including online courses and webinars on financial innovation.
-• This experience enhanced my research and content development skills while deepening my knowledge of FinTech.
+Neuro Ad Analyzer (project) · 2024 · neuro-retail-pro.vercel.app
+- Scores a piece of creative for attention, emotional response and recall before any money goes into it, combining a neuroscience model of perception with ML.
 
-SIDE PROJECTS
-
-Real Estate AI Agent (Tumai) | Agentic Document Assistant
-Jan 2025 to now
-• Designed and developed an AI-powered assistant to help real estate professionals manage documents via a natural language chat interface.
-• The agent enables users to upload, delete, retrieve, and send documents by email, integrating backend actions with LLM-driven interaction.
-• Built with Python, OpenAI Agents SDK, PostgreSQL and React, the app leverages agentic workflows and embeddings for intelligent file handling.
-• Demonstrates ability to translate user intent into dynamic task execution, blending LLMs with structured system tools.
-
-EDUCATION
-
-University College London (UCL)
-MSci Neuroscience (Upper 2.1) | Sep 2018 to Jun 2022
-• Thesis: "The use of optogenetics to understand motor behaviour in mice."
-• Key modules: Neural Computation and Molecular Biology for Neuroscientists.
-
-Imperial College London
-Mathematics for Machine Learning | Jun 2021 to Aug 2021
+RESEARCH
+- Master's project, UCL: how the Drosophila retina develops. I did the dissections myself and used 3D models of the developing tissue.
+- Bachelor's project, UCL: optogenetics in mice, switching on specific neurons to see how they help the animal walk, with the long-term aim of helping people with motor disorders.
 
 SKILLS
-• Machine Learning, Python, SQL, JavaScript, Go, React, Node.js
-• Agentic Frameworks: LangGraph, DSPy, OpenAI
-• Cloud/Infra: AWS, GCP, PostgreSQL, Docker, Git
-• Other: Prompt Engineering, Team Leadership, Communication, IoT, N8N
+AI and ML: Python, LLM agents (LangGraph, DSPy, OpenAI Agents SDK), RAG, scikit-learn, XGBoost
+Neuroscience: optogenetics, dissection, 3D tissue models, stroke after-effects (neglect, aprosodia), voice analysis
+Software: FastAPI, SQL, PostgreSQL, JavaScript, React, Node.js, Go
+Cloud: AWS, GCP, Docker, Git, Vercel
+
+EDUCATION
+University College London (UCL): MSci Neuroscience (Upper 2.1), integrated Bachelor's and Master's · Sep 2018 to Jun 2022
+Imperial College London: Mathematics for Machine Learning · Jun 2021 to Aug 2021
+
+AWARDS AND CERTIFICATIONS
+- Datathon Winner 2024, IBM
+- Machine Learning Award, Lloyds
+- AWS Cloud Practitioner
 
 LANGUAGES
-• English (Native), Spanish (Native), French (Highly proficient)
-
-CERTIFICATIONS AND AWARDS
-• AWS Cloud Practitioner, Amazon Web Services
-• Datathon Winner 2024, IBM
-• Machine Learning Award, Lloyds
+English: Native · Spanish: Native · French: Highly proficient

@@ -17,8 +17,8 @@ export function WorkPanel() {
         What I am building
       </h2>
       <p className="mt-3 max-w-[58ch] text-[16px] leading-relaxed text-[color:var(--on-void-2)]">
-        Neuroscience I can put in someone&apos;s hands. NeuroPop is the main
-        thing; Neuro Ad Analyzer came before it.
+        NeuroPop, an app for people after a stroke, is what I&apos;m building
+        now. Neuro Ad Analyzer came before it.
       </p>
 
       <Section title="Now">
@@ -117,7 +117,7 @@ export function AboutPanel() {
       </h2>
       <p className="mt-3 max-w-[56ch] text-[16px] leading-relaxed text-[color:var(--on-void-2)]">
         I studied neuroscience at UCL, spent three years building AI at IBM, and
-        now I build neurotech.
+        now I&apos;m building an app for people after a stroke.
       </p>
 
       <ol className="relative mt-8 border-l border-[color:var(--screen-line)] pl-6">

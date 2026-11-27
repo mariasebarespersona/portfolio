@@ -10,7 +10,7 @@ export const ROLE = "Neuroscientist and AI Engineer";
 
 /** Hero subtext cap is 20 words. */
 export const LEAD =
-  "I build tools that turn brain research into something a person can use.";
+  "I'm building NeuroPop, a home-practice app for people after a stroke.";
 
 /** The main one first, then what came before it. */
 export const MAJOR = ["neuropop"] as const;
@@ -39,7 +39,7 @@ export const evidence: Record<string, string> = {
  *  number she cannot stand behind. */
 export const outcome: Record<string, string> = {
   neuropop:
-    "A home-practice app for people after a stroke, in Spanish and English. 13 games for visual neglect, emotion in the voice and everyday planning, and a portal where therapists choose each patient's games and follow their activity. Its first patients already use it at home, and I'm working with Spanish hospitals and rehabilitation centres to bring it to theirs. Next to it, an interactive site where the brain's grid cells emerge as you walk.",
+    "A home-practice app for people after a stroke, in Spanish and English. 13 games for visual neglect, emotion in the voice and everyday planning, and a portal where therapists choose each patient's games and follow their activity. Its first patients already use it at home, and I'm working with Spanish hospitals and rehabilitation centres to bring it to theirs.",
   "neuro-ad-analyzer":
     "Deployed and open to try. It scores a piece of creative for attention, emotional response and recall before any money goes into it.",
 };
@@ -71,8 +71,8 @@ export const tracks = [
     lane: "Now",
     title: "NeuroPop",
     status: "Open to collaborations",
-    body: "Tools that take one brain condition each and turn the research into something a person can pick up and use. The first is a home-practice app for people after a stroke, for visual neglect and for emotion in the voice, with a portal for their therapists.",
-    ask: "I want company on this: clinicians, speech and language therapists, neuropsychologists, researchers, people living with these conditions, and neurotech teams I could build with.",
+    body: "A home-practice app for people after a stroke: short games for visual neglect, for emotion in the voice and for everyday planning, with a portal where their therapists choose the games and follow their activity.",
+    ask: "I want company on this: clinicians, speech and language therapists, neuropsychologists, researchers, people who have had a stroke and their families, and neurotech teams I could build with.",
   },
 ] as const;
 

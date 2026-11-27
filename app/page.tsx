@@ -96,9 +96,8 @@ export default function Hola() {
           title. This is the page described once, in plain words, for both. */}
       <p className="sr-only">
         María Sebares is a neuroscientist and AI engineer based in Madrid. She
-        builds NeuroPop, tools that turn brain research into something a person
-        can use, starting with a home-practice app for people after a stroke,
-        and is open to collaborations on it. Before that she built Neuro Ad
+        builds NeuroPop, a home-practice app for people after a stroke, and is
+        open to collaborations on it. Before that she built Neuro Ad
         Analyzer, which scores ads for attention and emotional response.
         Previously an AI Engineer at IBM for three years, building agentic
         systems for a bank. MSci Neuroscience, University College London.

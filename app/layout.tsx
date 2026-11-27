@@ -74,7 +74,7 @@ export default function RootLayout({
               url: SITE,
               jobTitle: "Neuroscientist and AI Engineer",
               description:
-                "Neuroscientist and AI engineer. Founder of NeuroPop, tools that turn brain research into something a person can use. Previously AI Engineer at IBM. MSci Neuroscience, UCL.",
+                "Neuroscientist and AI engineer. Founder of NeuroPop, a home-practice app for people after a stroke. Previously AI Engineer at IBM. MSci Neuroscience, UCL.",
               nationality: ["Spanish", "British"],
               knowsLanguage: ["en", "es", "fr"],
               alumniOf: {

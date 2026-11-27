@@ -78,13 +78,12 @@ export default function ResumePage() {
                 </div>
                 <div className="text-sm text-neutral-600 mb-2 font-medium">Madrid · neurpop.space</div>
                 <ul className="list-disc list-outside ml-4 text-sm text-neutral-800 space-y-1.5">
-                    <li>Founded a startup that turns neuroscience into tools people use at home. Its first product, an app for people after a stroke, is already used at home by its <strong>first patients</strong>.</li>
+                    <li>Founded a health-tech startup that builds a home-practice app for people after a stroke, already used at home by its <strong>first patients</strong>.</li>
                     <li>Working with Spanish <strong>hospitals</strong> and neuro-rehabilitation centres in Madrid to bring the app to their patients, on a model where centres pay per patient after a trial period.</li>
                     <li>Designed and shipped the app in Spanish and English: <strong>13 games</strong> for visual neglect, emotion in the voice and everyday planning, several of them in 3D, built for users aged 55 to 80.</li>
                     <li>Built the portal where therapists enrol a patient with a QR code, choose their games and follow their activity.</li>
                     <li>Wrote in-browser voice analysis (pitch, loudness, rate) that compares a sentence with the person&apos;s own neutral voice. The audio never leaves the phone.</li>
                     <li>Prepared the EU medical device (MDR) qualification and classification consultation with the Spanish medicines agency (AEMPS), with a scientific summary of 25 referenced papers.</li>
-                    <li>Also built an interactive neuroscience site where the brain&apos;s grid cells, its hexagonal spatial map, emerge as you walk.</li>
                 </ul>
             </div>
 
