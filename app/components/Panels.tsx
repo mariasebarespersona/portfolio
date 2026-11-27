@@ -113,7 +113,7 @@ export function AboutPanel() {
   return (
     <>
       <h2 className="text-3xl font-semibold tracking-[-0.035em] md:text-5xl">
-        Neuroscience, then AI
+        Neuroscience + AI
       </h2>
       <p className="mt-3 max-w-[56ch] text-[16px] leading-relaxed text-[color:var(--on-void-2)]">
         I studied neuroscience at UCL, spent three years building AI at IBM, and
