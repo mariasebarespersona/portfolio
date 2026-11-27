@@ -39,7 +39,7 @@ export const evidence: Record<string, string> = {
  *  number she cannot stand behind. */
 export const outcome: Record<string, string> = {
   neuropop:
-    "A home-practice app for people after a stroke, in Spanish and English. 13 games for visual neglect, emotion in the voice and everyday planning, and a portal where therapists choose each patient's games and follow their activity. Its first patients have been using it at home since November 2026. Next to it, an interactive site where the brain's grid cells emerge as you walk.",
+    "A home-practice app for people after a stroke, in Spanish and English. 13 games for visual neglect, emotion in the voice and everyday planning, and a portal where therapists choose each patient's games and follow their activity. Its first patients already use it at home, and I'm working with Spanish hospitals and rehabilitation centres to bring it to theirs. Next to it, an interactive site where the brain's grid cells emerge as you walk.",
   "neuro-ad-analyzer":
     "Deployed and open to try. It scores a piece of creative for attention, emotional response and recall before any money goes into it.",
 };
